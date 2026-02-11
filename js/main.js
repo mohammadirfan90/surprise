@@ -10,10 +10,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const message = "You are my sunflower 🌻";
     const images = [
-        '../assets/images/1.jpg', // Sunflower field
-        '../assets/images/2.jpg', // Close up sunflower
-        '../assets/images/3.jpg', // Sunflower sunflower
-        '../assets/images/4.jpg'  // Heart bokeh or similar
+        'assets/images/1.jpg', // Sunflower field
+        'assets/images/2.jpg', // Close up sunflower
+        'assets/images/3.jpg', // Sunflower sunflower
+        'assets/images/4.jpg'  // Heart bokeh or similar
     ];
 
     let currentSlide = 0;
